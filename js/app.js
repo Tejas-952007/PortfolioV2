@@ -5,22 +5,18 @@
 import {
   PERSONAL_INFO,
   FEATURED_PROJECTS,
-  FLAGSHIP_PROJECTS,
   OTHER_PROJECTS,
   EDUCATION_DATA,
   EXPERIENCE_DATA,
   SKILLS_DATA,
   HACKATHONS_AND_AWARDS,
-  CERTIFICATES_DATA,
   BUILD_LOG
 } from './data.js?v=20261226';
 
-import { ProjectConstellation } from './constellation.js';
 import {
   renderIconImg,
   renderSymbolChip,
-  renderCategoryGlyph,
-  renderIssuerBadge
+  renderCategoryGlyph
 } from './icons.js?v=20261226';
 
 class SystemsLabApp {
