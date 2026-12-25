@@ -1,0 +1,324 @@
+/* ==========================================================================
+   TEJAS // SYSTEMS LAB — Design System Tokens & 5 Theme Architectures
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  /* Typography Scale */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-tech: 'Space Grotesk', sans-serif;
+
+  /* Fluid Spacing Scale */
+  --space-2xs: clamp(0.25rem, 0.2rem + 0.25vw, 0.375rem);
+  --space-xs: clamp(0.5rem, 0.45rem + 0.25vw, 0.625rem);
+  --space-sm: clamp(0.75rem, 0.7rem + 0.25vw, 1rem);
+  --space-md: clamp(1.25rem, 1.15rem + 0.5vw, 1.75rem);
+  --space-lg: clamp(2rem, 1.8rem + 1vw, 3rem);
+  --space-xl: clamp(3.5rem, 3rem + 2.5vw, 5.5rem);
+  --space-2xl: clamp(5rem, 4.2rem + 4vw, 8rem);
+
+  /* Container & Layout */
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --container-pad: clamp(1rem, 0.8rem + 1.2vw, 2rem);
+  --nav-height: 72px;
+
+  /* Border Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Transitions & Curves */
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 280ms;
+  --duration-slow: 480ms;
+
+  /* Z-Index Hierarchy */
+  --z-bg: -1;
+  --z-base: 1;
+  --z-sticky: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}
+
+/* ==========================================================================
+   THEME 1: Aurora Glass (Default — Black, Crimson Red, Precision Blue & Amber)
+   Recruiter-grade obsidian neutrals with balanced red/blue/amber hierarchy
+   ========================================================================== */
+:root,
+body[data-theme="aurora-glass"] {
+  --theme-name: "Obsidian Crimson";
+  --bg-app: #06080c;
+  --bg-gradient: radial-gradient(circle at 82% 12%, rgba(239, 68, 68, 0.06) 0%, transparent 42%),
+                 radial-gradient(circle at 18% 85%, rgba(56, 189, 248, 0.06) 0%, transparent 45%),
+                 #06080c;
+  --surface-base: #0b0e14;
+  --surface-raised: #10151f;
+  --surface-overlay: rgba(12, 16, 24, 0.96);
+  --surface-card: #0d1119;
+  --surface-card-hover: #141b27;
+
+  --glass-bg: rgba(6, 8, 12, 0.88);
+  --glass-border: rgba(148, 163, 184, 0.12);
+  --glass-border-hover: rgba(239, 68, 68, 0.42);
+  --glass-blur: blur(14px);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-faint: #64748b;
+
+  /* Balanced Triad: Crimson Red (Brand/CTA) + Precision Blue (Tech) + Amber (Awards) */
+  --accent-primary: #ef4444;
+  --accent-secondary: #38bdf8;
+  --accent-tertiary: #fbbf24;
+  --accent-gradient: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  --accent-glow: rgba(239, 68, 68, 0.28);
+  --aurora-ambient-1: rgba(239, 68, 68, 0.1);
+  --aurora-ambient-2: rgba(56, 189, 248, 0.1);
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-active: rgba(56, 189, 248, 0.55);
+  --shadow-card: 0 12px 32px -10px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-glow: 0 0 28px -6px rgba(239, 68, 68, 0.28);
+  --badge-bg: rgba(56, 189, 248, 0.1);
+  --badge-border: rgba(56, 189, 248, 0.28);
+  --badge-text: #7dd3fc;
+
+  /* Map icon.css tokens to portfolio tokens */
+  --bg: var(--bg-app);
+  --surface: var(--surface-raised);
+  --card: var(--surface-card);
+  --ink: var(--text-primary);
+  --muted: var(--text-muted);
+  --accent: var(--accent-primary);
+  --line: var(--border-subtle);
+}
+
+/* ==========================================================================
+   THEME 2: Cinematic Noir
+   Deepest graphite & obsidian surfaces, laser red/amber accents, filmic depth
+   ========================================================================== */
+body[data-theme="cinematic-noir"] {
+  --theme-name: "Cinematic Noir";
+  --bg-app: #030303;
+  --bg-gradient: radial-gradient(circle at 80% 10%, rgba(220, 38, 38, 0.1) 0%, transparent 40%),
+                 radial-gradient(circle at 20% 80%, rgba(245, 158, 11, 0.08) 0%, transparent 45%),
+                 #030303;
+  --surface-base: #080808;
+  --surface-raised: #111111;
+  --surface-overlay: #181818;
+  --surface-card: rgba(14, 14, 14, 0.85);
+  --surface-card-hover: rgba(24, 24, 24, 0.95);
+
+  --glass-bg: rgba(10, 10, 10, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-border-hover: rgba(239, 68, 68, 0.4);
+  --glass-blur: blur(16px);
+
+  --text-primary: #ffffff;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-faint: #71717a;
+
+  --accent-primary: #ef4444;
+  --accent-secondary: #f59e0b;
+  --accent-tertiary: #f43f5e;
+  --accent-gradient: linear-gradient(135deg, #ef4444 0%, #f97316 100%);
+  --accent-glow: rgba(239, 68, 68, 0.35);
+  --aurora-ambient-1: rgba(220, 38, 38, 0.15);
+  --aurora-ambient-2: rgba(245, 158, 11, 0.12);
+
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-active: rgba(239, 68, 68, 0.6);
+  --shadow-card: 0 20px 48px -10px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-glow: 0 0 40px -8px rgba(239, 68, 68, 0.3);
+  --badge-bg: rgba(239, 68, 68, 0.12);
+  --badge-border: rgba(239, 68, 68, 0.35);
+  --badge-text: #fca5a5;
+}
+
+/* ==========================================================================
+   THEME 3: Cyber Terminal
+   CLI-inspired, monospace accents, phosphor green/cyan scan lines & prompt
+   ========================================================================== */
+body[data-theme="cyber-terminal"] {
+  --theme-name: "Cyber Terminal";
+  --bg-app: #040d08;
+  --bg-gradient: radial-gradient(circle at 50% 10%, rgba(16, 185, 129, 0.12) 0%, transparent 50%),
+                 radial-gradient(circle at 80% 90%, rgba(6, 182, 212, 0.09) 0%, transparent 40%),
+                 #040d08;
+  --surface-base: #06130b;
+  --surface-raised: #0b1f13;
+  --surface-overlay: #102a1b;
+  --surface-card: rgba(8, 24, 15, 0.8);
+  --surface-card-hover: rgba(14, 38, 24, 0.9);
+
+  --glass-bg: rgba(6, 20, 12, 0.85);
+  --glass-border: rgba(52, 211, 153, 0.18);
+  --glass-border-hover: rgba(52, 211, 153, 0.5);
+  --glass-blur: blur(14px);
+
+  --text-primary: #ecfdf5;
+  --text-secondary: #a7f3d0;
+  --text-muted: #6ee7b7;
+  --text-faint: #059669;
+
+  --accent-primary: #10b981;
+  --accent-secondary: #06b6d4;
+  --accent-tertiary: #34d399;
+  --accent-gradient: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
+  --accent-glow: rgba(16, 185, 129, 0.4);
+  --aurora-ambient-1: rgba(16, 185, 129, 0.2);
+  --aurora-ambient-2: rgba(6, 182, 212, 0.15);
+
+  --border-subtle: rgba(52, 211, 153, 0.15);
+  --border-active: #10b981;
+  --shadow-card: 0 14px 36px -10px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(52, 211, 153, 0.2);
+  --shadow-glow: 0 0 35px -5px rgba(16, 185, 129, 0.35);
+  --badge-bg: rgba(16, 185, 129, 0.15);
+  --badge-border: rgba(16, 185, 129, 0.4);
+  --badge-text: #6ee7b7;
+}
+
+/* ==========================================================================
+   THEME 4: Swiss Editorial
+   Disciplined architectural grids, stark monochrome contrast, crisp lines
+   ========================================================================== */
+body[data-theme="swiss-editorial"] {
+  --theme-name: "Swiss Editorial";
+  --bg-app: #0f1012;
+  --bg-gradient: none;
+  --surface-base: #141619;
+  --surface-raised: #1c1f24;
+  --surface-overlay: #242930;
+  --surface-card: #181b20;
+  --surface-card-hover: #20242b;
+
+  --glass-bg: #141619;
+  --glass-border: #2d333b;
+  --glass-border-hover: #f3f4f6;
+  --glass-blur: none;
+
+  --text-primary: #ffffff;
+  --text-secondary: #e5e7eb;
+  --text-muted: #9ca3af;
+  --text-faint: #6b7280;
+
+  --accent-primary: #f97316;
+  --accent-secondary: #e5e7eb;
+  --accent-tertiary: #ffffff;
+  --accent-gradient: linear-gradient(135deg, #ffffff 0%, #f97316 100%);
+  --accent-glow: rgba(249, 115, 22, 0.2);
+  --aurora-ambient-1: transparent;
+  --aurora-ambient-2: transparent;
+
+  --border-subtle: #2d333b;
+  --border-active: #ffffff;
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.4), 0 0 0 1px #2d333b;
+  --shadow-glow: none;
+  --badge-bg: #22262e;
+  --badge-border: #3f4756;
+  --badge-text: #f97316;
+}
+
+/* ==========================================================================
+   THEME 5: Cosmic Explorer
+   Deep stellar navy/indigo void, starfield particles, galactic cyan/violet glow
+   ========================================================================== */
+body[data-theme="cosmic-explorer"] {
+  --theme-name: "Cosmic Explorer";
+  --bg-app: #030614;
+  --bg-gradient: radial-gradient(circle at 50% 15%, rgba(99, 102, 241, 0.22) 0%, transparent 55%),
+                 radial-gradient(circle at 85% 85%, rgba(168, 85, 247, 0.18) 0%, transparent 45%),
+                 radial-gradient(circle at 15% 75%, rgba(14, 165, 233, 0.16) 0%, transparent 45%),
+                 #030614;
+  --surface-base: #070d24;
+  --surface-raised: #0d1638;
+  --surface-overlay: #13204d;
+  --surface-card: rgba(13, 22, 56, 0.72);
+  --surface-card-hover: rgba(22, 36, 88, 0.85);
+
+  --glass-bg: rgba(9, 16, 42, 0.75);
+  --glass-border: rgba(129, 140, 248, 0.2);
+  --glass-border-hover: rgba(168, 85, 247, 0.5);
+  --glass-blur: blur(22px) saturate(200%);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #c7d2fe;
+  --text-muted: #818cf8;
+  --text-faint: #4f46e5;
+
+  --accent-primary: #818cf8;
+  --accent-secondary: #c084fc;
+  --accent-tertiary: #38bdf8;
+  --accent-gradient: linear-gradient(135deg, #818cf8 0%, #c084fc 50%, #38bdf8 100%);
+  --accent-glow: rgba(129, 140, 248, 0.4);
+  --aurora-ambient-1: rgba(99, 102, 241, 0.3);
+  --aurora-ambient-2: rgba(168, 85, 247, 0.25);
+
+  --border-subtle: rgba(129, 140, 248, 0.15);
+  --border-active: #818cf8;
+  --shadow-card: 0 18px 44px -10px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(129, 140, 248, 0.18);
+  --shadow-glow: 0 0 45px -5px rgba(129, 140, 248, 0.35);
+  --badge-bg: rgba(129, 140, 248, 0.15);
+  --badge-border: rgba(129, 140, 248, 0.35);
+  --badge-text: #a5b4fc;
+}
+
+/* ==========================================================================
+   GLOBAL RESET & ACCESSIBILITY FOCUS RING
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 1.5rem);
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  min-height: 100vh;
+  position: relative;
+  transition: background-color var(--duration-normal) var(--ease-smooth),
+              color var(--duration-normal) var(--ease-smooth);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+  border-radius: var(--radius-xs);
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

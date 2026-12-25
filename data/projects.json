@@ -1,82 +1,137 @@
 [
-    {
-        "id": 1,
-        "title": "Email/SMS Spam Classifier",
-        "problem_stat": "High volume of spam messages reaching users' inboxes.",
-        "approach": "Used Multinomial Naive Bayes with TF-IDF vectorization for text classification.",
-        "tech_stack": "Python, Streamlit, Scikit-Learn, NLTK",
-        "github_url": "https://github.com/Tejas-952007/email-spam-classifier",
-        "live_demo_url": "https://smart-spam-detector.streamlit.app/",
-        "category": "AI/ML"
-    },
-    {
-        "id": 2,
-        "title": "TaskAgent (Voice UI)",
-        "problem_stat": "Traditional task managers require manual typing and lack real-time voice feedback.",
-        "approach": "Integrated Web Speech API for voice recognition and Chart.js for analytics.",
-        "tech_stack": "Web UI, Chart.js, Voice Recognition",
-        "github_url": "https://github.com/Tejas-952007/TaskAgent-Agentic-Task-Manager-with-Voice-UI",
-        "live_demo_url": "https://tejas-952007.github.io/TaskAgent-Agentic-Task-Manager-with-Voice-UI/",
-        "category": "Web Development"
-    },
-    {
-        "id": 3,
-        "title": "EngiPlanner",
-        "problem_stat": "Engineering students need a specialized tool for project and academic planning.",
-        "approach": "Built a structured scheduling application with React.",
-        "tech_stack": "Software Engineering, Web App",
-        "github_url": "https://github.com/Tejas-952007/EngiPlanner",
-        "live_demo_url": "https://engiplanner.vercel.app",
-        "category": "Software Engineering"
-    },
-    {
-        "id": 4,
-        "title": "Movie Recommender System",
-        "problem_stat": "Users struggle to find relevant movies to watch based on their interests.",
-        "approach": "Implemented a content-based filtering system using TF-IDF and Cosine Similarity.",
-        "tech_stack": "Python, TF-IDF, Cosine Similarity",
-        "github_url": "https://github.com/Tejas-952007/movie-recommender-system",
-        "live_demo_url": "https://mrs-tejas.streamlit.app/",
-        "category": "AI/ML"
-    },
-    {
-        "id": 5,
-        "title": "AI Research Assistant",
-        "problem_stat": "Academic and research papers are often dense and time-consuming to digest.",
-        "approach": "Built a Streamlit application using Gemini 1.5 Flash and LangChain to provide interactive, easy-to-understand explanations of research papers.",
-        "tech_stack": "Streamlit, LangChain, Google Gemini API, PyPDF2",
-        "github_url": "https://github.com/Tejas-952007/AGENTIC_AI_WORKSHOP/blob/main/app.py",
-        "live_demo_url": "",
-        "category": "AI/ML"
-    },
-    {
-        "id": 6,
-        "title": "Autonomous Web-Search Agent",
-        "problem_stat": "Standard LLMs have a knowledge cutoff and cannot access real-time information or verify current events independently.",
-        "approach": "Implemented an autonomous agent using the ReAct (Reasoning and Acting) framework on LangGraph with Tavily and DuckDuckGo Search APIs.",
-        "tech_stack": "LangChain, LangGraph, Google Gemini API, Tavily Search API",
-        "github_url": "https://github.com/Tejas-952007/AGENTIC_AI_WORKSHOP/blob/main/langchain_agent_tavily.py",
-        "live_demo_url": "",
-        "category": "AI/ML"
-    },
-    {
-        "id": 7,
-        "title": "Multi-Provider LLM Integration Suite",
-        "problem_stat": "Organizations struggle to compare and switch between different LLM providers (Google, Hugging Face, Groq) to optimize for cost, speed, or accuracy.",
-        "approach": "Developed a suite of implementation patterns for integrating and orchestrating various LLMs using Sequential and Parallel Chains.",
-        "tech_stack": "Google Gemini, Hugging Face Hub, Groq API, LangChain",
-        "github_url": "https://github.com/Tejas-952007/AGENTIC_AI_WORKSHOP/",
-        "live_demo_url": "",
-        "category": "AI/ML"
-    },
-    {
-        "id": 8,
-        "title": "Farmer Crop Advisor",
-        "problem_stat": "Indian farmers lack accessible, data-driven guidance on which crops to plant based on their soil composition and local weather conditions.",
-        "approach": "Built an AI-powered crop recommendation system using a Random Forest classifier trained on 2,200+ samples across 22 crops. Integrated live weather data via OpenWeather API and added multi-language support (English, Hindi, Marathi) with Plotly visualizations.",
-        "tech_stack": "Python, Scikit-learn, Streamlit, Plotly, OpenWeather API, pandas, numpy",
-        "github_url": "https://github.com/Tejas-952007/Farmer-friend-using-Random-Forset-Algorithim",
-        "live_demo_url": "https://farmer-friend-using-random-forset-algorithim.streamlit.app/",
-        "category": "AI/ML"
-    }
+  {
+    "id": 1,
+    "title": "QueryGuard AI",
+    "badge": "1st Position Winner — Codeutsava X.0 (NIT Raipur)",
+    "flagship": true,
+    "category": "AI & Database Systems",
+    "problem_stat": "Database administrators spend excessive time diagnosing slow queries, identifying missing composite indexes, and rewriting inefficient SQL. Existing observability tools require exposing raw query text and sensitive row data to external services.",
+    "approach": "Built a privacy-first AI database performance tuning copilot for PostgreSQL. Ingests only masked workload metadata, parses execution plans into Directed Acyclic Graphs, simulates hypothetic indexes (pg_qualstats / hypopg), and explains recommendations with execution-plan evidence.",
+    "tech_stack": "PostgreSQL, Python, Graph Intelligence, FastAPI, Explain Graph Parser",
+    "github_url": "https://github.com/Tejas-952007/QueryGuard-AI-NIT-RAIPURhackthon-repo-",
+    "live_demo_url": "",
+    "image_path": "queryguard-arch.png"
+  },
+  {
+    "id": 2,
+    "title": "VaultAI",
+    "badge": "Smart India Hackathon 2026 Qualifier",
+    "flagship": true,
+    "category": "Agentic AI & Sovereign Systems",
+    "problem_stat": "Heavy process facilities and refineries (like MRPL) handle confidential engineering schematics and SOPs. They cannot risk sending this proprietary data to external cloud LLM APIs.",
+    "approach": "Sovereign on-premise agentic AI workbench powered by quantized open-weight LLMs (DeepSeek-Coder, Llama), local document embedding pipelines, strict tool sandboxing, and immutable local compliance audit trails.",
+    "tech_stack": "Local LLMs, DeepSeek-Coder, LangChain, FastAPI, Vector Store, Python",
+    "github_url": "https://github.com/Tejas-952007/VaultAI",
+    "live_demo_url": "",
+    "image_path": ""
+  },
+  {
+    "id": 3,
+    "title": "CivicResolve AI",
+    "badge": "Deployed Live on Render",
+    "flagship": true,
+    "category": "Data Science & Machine Learning",
+    "problem_stat": "Municipal 311 systems handle hundreds of thousands of non-emergency grievances. First-Come-First-Served dispatch causes severe backlogs and delays for critical public infrastructure hazards.",
+    "approach": "Leakage-free ML pipeline trained on 10,000 rank-stratified records. Evaluates Random Forest regression (Test MAE 251.99 hrs, Median AE 15.59 hrs) and class-balanced logistic regression (Recall 88.73%, F1 0.7093) with K-Means clustering and tabular Q-learning capacity allocation simulation.",
+    "tech_stack": "Python, Flask, Scikit-Learn, K-Means, Tabular Q-Learning, Plotly, Render",
+    "github_url": "https://github.com/Tejas-952007/CivicResolve-AI",
+    "live_demo_url": "https://civicresolve-ai-gype.onrender.com/dashboard",
+    "image_path": ""
+  },
+  {
+    "id": 4,
+    "title": "Farmer Crop Advisor (India-Focused)",
+    "flagship": false,
+    "category": "Machine Learning",
+    "problem_stat": "Indian farmers lack accessible, data-driven crop recommendations based on their soil composition and local weather.",
+    "approach": "Trained Random Forest classifier on 2,200+ samples across 22 crops with live weather integration via OpenWeather API and trilingual interface (English, Hindi, Marathi).",
+    "tech_stack": "Python, Scikit-Learn, Streamlit, Plotly, OpenWeather API, Pandas",
+    "github_url": "https://github.com/Tejas-952007/Farmer-friend-using-Random-Forset-Algorithim",
+    "live_demo_url": "https://farmer-friend-using-random-forset-algorithim.streamlit.app/",
+    "image_path": ""
+  },
+  {
+    "id": 5,
+    "title": "TaskAgent (Voice UI)",
+    "flagship": false,
+    "category": "Web Development",
+    "problem_stat": "Traditional task managers require manual typing and lack hands-free accessibility or productivity velocity metrics.",
+    "approach": "Integrated Web Speech API for voice recognition and Chart.js for real-time analytics with zero external heavy libraries.",
+    "tech_stack": "JavaScript, Web Speech API, Chart.js, CSS3, GitHub Pages",
+    "github_url": "https://github.com/Tejas-952007/TaskAgent-Agentic-Task-Manager-with-Voice-UI",
+    "live_demo_url": "https://tejas-952007.github.io/TaskAgent-Agentic-Task-Manager-with-Voice-UI/",
+    "image_path": ""
+  },
+  {
+    "id": 6,
+    "title": "EngiPlanner",
+    "flagship": false,
+    "category": "Software Engineering",
+    "problem_stat": "Engineering students need a centralized tool for tracking project sprint deadlines, exam timetables, and academic milestones.",
+    "approach": "Built a structured scheduling and milestone tracking application with React and local persistent storage.",
+    "tech_stack": "React, JavaScript, Web App, Vercel",
+    "github_url": "https://github.com/Tejas-952007/EngiPlanner",
+    "live_demo_url": "https://engiplanner.vercel.app",
+    "image_path": ""
+  },
+  {
+    "id": 7,
+    "title": "Autonomous Web-Search Agent",
+    "flagship": false,
+    "category": "Agentic AI",
+    "problem_stat": "Standard LLMs have knowledge cutoffs and cannot verify real-time events independently.",
+    "approach": "Implemented an autonomous agent using the ReAct (Reasoning and Acting) loop on LangGraph with Tavily and DuckDuckGo Search APIs.",
+    "tech_stack": "LangChain, LangGraph, Google Gemini API, Tavily Search API",
+    "github_url": "https://github.com/Tejas-952007/AGENTIC_AI_WORKSHOP/blob/main/langchain_agent_tavily.py",
+    "live_demo_url": "",
+    "image_path": ""
+  },
+  {
+    "id": 8,
+    "title": "AI Research Assistant",
+    "flagship": false,
+    "category": "Agentic AI",
+    "problem_stat": "Dense scientific and academic papers are time-consuming to digest and cross-reference.",
+    "approach": "Streamlit application using Gemini 1.5 Flash and LangChain for interactive, grounded Q&A and methodology summaries over multi-page research PDFs.",
+    "tech_stack": "Streamlit, LangChain, Google Gemini API, PyPDF2",
+    "github_url": "https://github.com/Tejas-952007/AGENTIC_AI_WORKSHOP/blob/main/app.py",
+    "live_demo_url": "",
+    "image_path": ""
+  },
+  {
+    "id": 9,
+    "title": "Multi-Provider LLM Integration Suite",
+    "flagship": false,
+    "category": "AI/ML",
+    "problem_stat": "Comparing and orchestrating different LLM providers (Google, Hugging Face, Groq) for cost, latency, and quality trade-offs.",
+    "approach": "Suite of orchestration patterns evaluating sequential and parallel chains across multiple model APIs.",
+    "tech_stack": "Google Gemini, Hugging Face Hub, Groq API, LangChain",
+    "github_url": "https://github.com/Tejas-952007/AGENTIC_AI_WORKSHOP/",
+    "live_demo_url": "",
+    "image_path": ""
+  },
+  {
+    "id": 10,
+    "title": "Movie Recommender System",
+    "flagship": false,
+    "category": "AI/ML",
+    "problem_stat": "Users struggle to discover relevant films tailored to their thematic tastes.",
+    "approach": "Implemented a content-based recommendation engine utilizing TF-IDF vectorization and Cosine Similarity matrices over 5,000 TMDB titles.",
+    "tech_stack": "Python, TF-IDF, Cosine Similarity, Streamlit",
+    "github_url": "https://github.com/Tejas-952007/movie-recommender-system",
+    "live_demo_url": "https://mrs-tejas.streamlit.app/",
+    "image_path": ""
+  },
+  {
+    "id": 11,
+    "title": "Email/SMS Spam Classifier",
+    "flagship": false,
+    "category": "AI/ML",
+    "problem_stat": "High volume of fraudulent and spam communication reaching consumer inboxes.",
+    "approach": "Trained Multinomial Naive Bayes classifier with TF-IDF vectorization and text preprocessing, deployed on Streamlit.",
+    "tech_stack": "Python, Streamlit, Scikit-Learn, NLTK",
+    "github_url": "https://github.com/Tejas-952007/email-spam-classifier",
+    "live_demo_url": "https://smart-spam-detector.streamlit.app/",
+    "image_path": ""
+  }
 ]

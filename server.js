@@ -40,7 +40,7 @@ app.use(express.static(path.join(__dirname)));
 // POST /api/contact - Save contact form message
 app.post('/api/contact', (req, res) => {
   try {
-    const { name, email, message } = req.body;
+    const { name, email, subject, message } = req.body;
     if (!name || !email || !message) {
       return res.status(400).json({ success: false, error: 'Name, email and message are required.' });
     }
@@ -49,6 +49,7 @@ app.post('/api/contact', (req, res) => {
       id: Date.now(),
       name: name.trim(),
       email: email.trim(),
+      subject: (subject || '').trim(),
       message: message.trim(),
       created_at: new Date().toISOString()
     });
